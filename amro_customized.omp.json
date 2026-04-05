@@ -32,7 +32,7 @@
         {
           "foreground": "#45F1C2",
           "style": "plain",
-          "template": " {{ .UserName }} on",
+          "template": " {{ .HostName/.UserName }} on",
           "type": "session"
         },
         {
